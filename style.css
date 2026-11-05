@@ -1,0 +1,16 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333333;
+    background-color: #87ceeb;
+}
+
+
+.card-img-top {
+    height: 160px;
+    object-fit: cover;
+}
+
+
+section {
+    scroll-margin-top: 70px;
+}
